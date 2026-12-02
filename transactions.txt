@@ -1,0 +1,4 @@
+Feature: Fund transfer
+NEFT transfer
+RTGS transfer
+
